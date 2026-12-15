@@ -1,4 +1,9 @@
 
+
+<p align="center">
+  <img src="./Chrome%20MD%20Hourglass%20Orbit%20Emblem.png" width="250" alt="The Museum of Digital Infinity Logo">
+</p>
+
 <div align="center">
 
 # THE MUSEUM OF DIGITAL INFINITY
